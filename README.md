@@ -1,25 +1,13 @@
-# Remove Website
+# Résumé
 
-This repository contains the source code for a simple website built with pure HTML and CSS. The website is designed to provide users with a straightforward interface for removing unwanted elements from their digital content.
+![HTML](https://img.shields.io/badge/HTML-17425B?style=flat) ![CSS](https://img.shields.io/badge/CSS-16685F?style=flat)
 
-## Features
+A two-column résumé with a single-column phone layout and a print stylesheet.
 
-- **Simple Interface**: Intuitive design for easy navigation.
-- **Element Removal**: Allows users to easily remove unwanted elements from web content.
-- **Pure HTML/CSS**: Built using only HTML and CSS, ensuring lightweight and fast performance.
+![Résumé preview](docs/preview.jpg)
 
-## Usage
+## Getting started
 
-1. Clone the repository:
+Open `index.html` in your browser. Edit the text in that file, then use print preview to check pagination. The local preview hides the contact lines.
 
-   ```bash
-   git clone https://github.com/HaroonSaifi17/Resume.git
-   ```
-### Contribution:
-
-Contributions are welcome! Feel free to submit pull requests or open issues for any suggestions, bug fixes, or improvements.
-
-### License:
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
+[License](LICENSE)

@@ -83,11 +83,17 @@ a{
 .small{
   font-size: 12px;
 }
-@media(max-width:350px){
- .main{
-   flex-direction: column;
- }
- .left,.right{
-   width: 100%;
- }
+
+a { color: #155e75; overflow-wrap: anywhere; }
+a:hover, a:focus-visible { text-decoration: underline; }
+.h-thin { color: #155e75; font-weight: 700; letter-spacing: .06em; margin-bottom: 4px; }
+@media screen and (max-width: 560px) {
+  .main { flex-direction: column; gap: 2rem; }
+  .left, .right { width: 100%; }
+  p { font-size: 15px; line-height: 1.45; }
+}
+@media print {
+  body { background: white; padding: 0; }
+  .wpr > div { box-shadow: none; }
+  h4, h5 { break-after: avoid; }
 }
